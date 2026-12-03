@@ -11,9 +11,11 @@
   </p>
 </div>
 
-I'm an aspiring astrophysicist and software developer interested in astronomy, scientific computing, data analysis, and accessible scientific software. I build tools that make scientific data easier to identify, analyse, and explore, alongside educational software that makes technical subjects more accessible.
+I am Renee Astraea, an aspiring astrophysicist and independent developer interested in applying computational methods to astronomical research. My interests include astronomical data analysis, scientific software, statistical methods, and the use of programming to investigate physical phenomena.
 
-My work is guided by an interest in open science, transparent methods, and practical tools for research and learning.
+My projects explore ways to make scientific information and technology more accessible. Taraka Sutra is an astronomy application that resolves alternative catalogue identifiers to retrieve information across astronomical databases. I also co-founded Project Cherenkov, an open-source bilingual learning platform that combines Olympiad materials with interactive visualisations for students in informatics, physics, and astronomy.
+
+Though I am legally known as Raden Bagus Narendra Tsaqiif Aryasuta Maldini, I operate professionally and academically as Renee Astraea.
 
 Technologies
 
