@@ -4,11 +4,11 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:EEBCDC,60:D8579C,100:B23E82&section=header&text=Renee%20Astraea&fontColor=FFFBFD&fontSize=58&fontAlignY=38&desc=she%2Fthey%20%C2%B7%20Yogyakarta%2C%20Indonesia&descColor=FAF3F7&descSize=18&descAlignY=60" alt="Renee Astraea" />
 
-Legal Name: Raden Bagus Narendra Tsaqiif Aryasuta Maldini
-
 <a href="https://github.com/Akirenaki">
   <img src="https://readme-typing-svg.demolab.com?font=Fraunces&weight=600&size=22&duration=3200&pause=900&color=B23E82&center=true&vCenter=true&width=640&lines=Aspiring+astrophysicist;Independent+web+developer;Human+rights+activist" alt="Aspiring astrophysicist · Independent web developer · Human rights activist" />
 </a>
+
+<sub>Legally Raden Bagus Narendra Tsaqiif Aryasuta Maldini</sub>
 
 <br />
 
@@ -31,8 +31,6 @@ I'm an aspiring astrophysicist and independent developer interested in applying 
 
 My work tries to make scientific information and tools more accessible. Alongside that, I write about philosophy, mostly on the mind, identity, and the foundations of knowledge, and I'm involved in human-rights advocacy.
 
-Though I am legally known as Raden Bagus Narendra Tsaqiif Aryasuta Maldini, I operate professionally and academically as Renee Astraea.
-
 - 🔭 Studying astronomy and astrophysics, with a focus on astronomical data and open science
 - 🛠️ Building scientific software and interactive learning tools
 - 🌱 Currently working on **Project Cherenkov** and **Taraka Sutra**
@@ -43,18 +41,56 @@ Though I am legally known as Raden Bagus Narendra Tsaqiif Aryasuta Maldini, I op
 
 ## ✦ Featured projects
 
-| Project | What it is | Stack |
-| :-- | :-- | :-- |
-| 🌌 **[Project Cherenkov](https://github.com/project-cherenkov/project-cherenkov-app)** · [live](https://www.projectcherenkov.dev/) | An open-source, bilingual (EN/ID) learning platform for Indonesian Science Olympiad students in informatics, physics, and astronomy, with interactive explanations and a Bayesian study planner. Co-founded with a five-person team; I lead software development and astronomy content. | `Next.js` `TypeScript` `PostgreSQL` `Drizzle ORM` |
-| ⭐ **[Taraka Sutra](https://github.com/Akirenaki/astronomy-multi-catalog-identifier-matcher)** | A CS50x capstone that resolves an object through SIMBAD, expands its aliases, and matches them against NASA's Exoplanet Archive. It separates a genuine no-match from an ambiguous name or a failed lookup. | `FastAPI` `Async Python` `PostgreSQL` `Three.js` |
-| 🪞 **[Portfolio & Publishing Platform](https://github.com/Akirenaki/Akirenaki.github.io)** · [live](https://akirenaki.github.io/) | A statically prerendered site where one structured record drives project cards, filters, case studies, and a print-ready CV. | `React` `React Router` `Vite` `Tailwind CSS` |
-| 🚀 **[Starship V3 Rocket](https://github.com/Akirenaki/Starship-V3-Rocket)** | A two-stage retropropulsive landing study simulated in OpenRocket. Team result: Silver Tier, 16th in Level III (international) at OSIFOG / BIRST 2026. | `OpenRocket` `OpenWind` |
-| 🎯 **[Trebuchet Mechanics](https://akirenaki.github.io/Physics-Trebuchet-Simulation-Grade-11/)** | A model, trajectory simulation, and prototype from a Grade 11 team project. | `JavaScript` `Physics modelling` |
-| 🤖 **Astronomical Data & AI Experiments** | A Langflow exoplanet-analysis workflow (97.50/100 in the IBM SkillsBuild × Hacktiv8 programme) and a retrieval chatbot grounded in a fixed HYG star subset that says when it doesn't know. | `Langflow` `LangChain` `Streamlit` `Chroma` |
-| 🐟 **FISHCOM** | A co-authored study on fish-waste liquid fertiliser for alkaline coastal soils. | `Field research` `pH analysis` |
-| ⚡ **CORGEIN** | A household electrostatic precipitator prototype. Team finalist: top five of ~200 at the HMM ITB Mechanical Festival. | `Electrostatics` `Prototyping` |
+<div align="center">
 
-More write-ups and case studies live on the [full project list](https://akirenaki.github.io/work).
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/project-cherenkov/project-cherenkov-app"><img src="https://raw.githubusercontent.com/Akirenaki/Akirenaki.github.io/refs/heads/main/assets-src/projects/project-cherenkov.jpg" alt="Project Cherenkov" width="100%" /></a>
+      <br /><br />
+      <b><a href="https://github.com/project-cherenkov/project-cherenkov-app">Project Cherenkov</a></b> · <a href="https://www.projectcherenkov.dev/">live</a>
+      <br />
+      <sub>An open-source, bilingual (EN/ID) learning platform for Science Olympiad students, with interactive explanations and a Bayesian study planner. Co-founded with a five-person team.</sub>
+      <br /><br />
+      <sub><code>Next.js</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Drizzle ORM</code></sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/Akirenaki/astronomy-multi-catalog-identifier-matcher"><img src="https://raw.githubusercontent.com/Akirenaki/Akirenaki.github.io/refs/heads/main/assets-src/projects/astronomical-multi-catalog-identifier-matcher.jpg" alt="Taraka Sutra" width="100%" /></a>
+      <br /><br />
+      <b><a href="https://github.com/Akirenaki/astronomy-multi-catalog-identifier-matcher">Taraka Sutra</a></b>
+      <br />
+      <sub>A CS50x capstone that resolves an object through SIMBAD and matches its aliases against NASA's Exoplanet Archive, separating a true no-match from a failed lookup.</sub>
+      <br /><br />
+      <sub><code>FastAPI</code> <code>Async Python</code> <code>PostgreSQL</code> <code>Three.js</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/Akirenaki/Akirenaki.github.io"><img src="https://raw.githubusercontent.com/Akirenaki/Akirenaki.github.io/refs/heads/main/assets-src/projects/independent-portfolio-publishing-platform.jpg" alt="Portfolio and Publishing Platform" width="100%" /></a>
+      <br /><br />
+      <b><a href="https://github.com/Akirenaki/Akirenaki.github.io">Portfolio &amp; Publishing Platform</a></b> · <a href="https://akirenaki.github.io/">live</a>
+      <br />
+      <sub>A statically prerendered site where one structured record drives project cards, filters, case studies, and a print-ready CV.</sub>
+      <br /><br />
+      <sub><code>React</code> <code>React Router</code> <code>Vite</code> <code>Tailwind CSS</code></sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/Akirenaki/Starship-V3-Rocket"><img src="https://raw.githubusercontent.com/Akirenaki/Akirenaki.github.io/refs/heads/main/assets-src/projects/starship-rocket.jpg" alt="Starship V3 Rocket" width="100%" /></a>
+      <br /><br />
+      <b><a href="https://github.com/Akirenaki/Starship-V3-Rocket">Starship V3 Rocket</a></b>
+      <br />
+      <sub>A two-stage retropropulsive landing study simulated in OpenRocket. Team result: Silver Tier, 16th in Level III (international) at OSIFOG / BIRST 2026.</sub>
+      <br /><br />
+      <sub><code>OpenRocket</code> <code>OpenWind</code></sub>
+    </td>
+  </tr>
+</table>
+
+<br />
+
+<a href="https://akirenaki.github.io/work"><img src="https://img.shields.io/badge/See_more_of_my_projects_→-D8579C?style=for-the-badge" alt="See more of my projects" /></a>
+
+</div>
 
 <br />
 
@@ -87,14 +123,39 @@ More write-ups and case studies live on the [full project list](https://akirenak
 
 ## ✦ Recognition
 
-| Date | Achievement |
-| :-- | :-- |
-| Dec 2026 | 🥈 **OSIFOG / BIRST 2026**, Level III (international): Silver Tier, ranked 16th |
-| Jun 2026 | 🥉 **OSN-K Astronomy** (city level, SMA): 3rd place |
-| May 2026 | 🏅 **HMM ITB Mechanical Festival** STEM Competition: top-five national finalist (~200 teams) |
-| Feb 2026 | 📜 **Immerse Education Essay Competition**, Philosophy: Scholar's Laureate (50% partial scholarship) |
-| Oct 2025 | 📜 **Immerse Education Essay Competition**: Honours List |
-| Jan 2026 / Jan 2025 | ⚛️ **New Primagama Mencari Juara**, Physics: semifinalist / finalist |
+<div align="center">
+
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://akirenaki.github.io/about"><img src="https://raw.githubusercontent.com/Akirenaki/Akirenaki.github.io/refs/heads/main/assets-src/credentials/award-osifog-birst-silver.jpg" alt="OSIFOG / BIRST 2026 certificate" width="100%" /></a>
+      <br /><br />
+      <b>🥈 OSIFOG / BIRST 2026</b>
+      <br />
+      <sub>Level III (international)<br />Silver Tier, ranked 16th<br />Dec 2026</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://akirenaki.github.io/about"><img src="https://raw.githubusercontent.com/Akirenaki/Akirenaki.github.io/refs/heads/main/assets-src/credentials/award-osn-k-astronomi-juara-3.jpg" alt="OSN-K Astronomy certificate" width="100%" /></a>
+      <br /><br />
+      <b>🥉 OSN-K Astronomy</b>
+      <br />
+      <sub>City level (SMA)<br />3rd place<br />Jun 2026</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://akirenaki.github.io/about"><img src="https://raw.githubusercontent.com/Akirenaki/Akirenaki.github.io/refs/heads/main/assets-src/credentials/award-hmm-itb-mechanical-festival.jpg" alt="HMM ITB Mechanical Festival certificate" width="100%" /></a>
+      <br /><br />
+      <b>🏅 HMM ITB Mechanical Festival</b>
+      <br />
+      <sub>STEM Competition<br />Top-five national finalist (~200 teams)<br />May 2026</sub>
+    </td>
+  </tr>
+</table>
+
+<br />
+
+<a href="https://akirenaki.github.io/about"><img src="https://img.shields.io/badge/See_more_of_my_awards_→-B23E82?style=for-the-badge" alt="See more of my awards" /></a>
+
+</div>
 
 <br />
 
