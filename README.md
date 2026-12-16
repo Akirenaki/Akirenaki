@@ -8,7 +8,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fraunces&weight=600&size=22&duration=3200&pause=900&color=B23E82&center=true&vCenter=true&width=640&lines=Aspiring+astrophysicist;Independent+web+developer;Human+rights+activist" alt="Aspiring astrophysicist · Independent web developer · Human rights activist" />
 </a>
 
-<sub>Legally Raden Bagus Narendra Tsaqiif Aryasuta Maldini</sub>
+<sub>Legal Name: Raden Bagus Narendra Tsaqiif Aryasuta Maldini</sub>
 
 <br />
 
@@ -27,9 +27,13 @@
 
 ## ✦ About
 
-I'm an aspiring astrophysicist and independent developer interested in applying computational methods to astronomical research: data analysis, scientific software, statistical methods, and using programming to investigate physical phenomena.
+I am Renee Astraea, an aspiring astrophysicist and independent developer interested in applying computational methods to astronomical research.
 
-My work tries to make scientific information and tools more accessible. Alongside that, I write about philosophy, mostly on the mind, identity, and the foundations of knowledge, and I'm involved in human-rights advocacy.
+My projects explore ways to make scientific information and technology more accessible. 
+
+Beyond science and software, I write about philosophy, particularly questions concerning the mind, identity, and the foundations of knowledge. 
+
+Though I am legally known as **Raden Bagus Narendra Tsaqiif Aryasuta Maldini**, I operate professionally and academically as **Renee Astraea**.
 
 - 🔭 Studying astronomy and astrophysics, with a focus on astronomical data and open science
 - 🛠️ Building scientific software and interactive learning tools
